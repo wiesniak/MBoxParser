@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "MBoxParser": {
+      "commandName": "Project",
+      "commandLineArgs": "\"d:\\Marcin\\google-takeout\\Cała poczta, w tym Spam i Kosz-002.mbox\" \"d:\\Marcin\\google-takeout\\emails"
+    }
+  }
+}
